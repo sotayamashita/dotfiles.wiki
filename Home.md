@@ -3,3 +3,7 @@
 ここからテーマを選択：
 http://color-themes.com/?view=index
 http://blog.raychenon.com/2014/07/27/how-to-change-ui-theme-on-intellij-and-android-studio/
+
+## Git
+
+https://twitter.com/elijahmanor/status/697055097356943360
