@@ -1,3 +1,11 @@
+## TODO
+
+```bash
+$ ln -s .gitconfig ~/.shdr/git/gitconfig
+```
+
+ref: http://apple.stackexchange.com/questions/115646/how-can-i-create-a-symbolic-link-in-terminal
+
 ## Intellij
 
 ここからテーマを選択：
