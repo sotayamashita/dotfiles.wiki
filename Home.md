@@ -1,7 +1,7 @@
 ## TODO
 
 ```bash
-$ ln -s .gitconfig ~/.shdr/git/gitconfig
+$ ln -s ~/.shdr/git/gitconfig ~/.gitconfig
 ```
 
 ref: http://apple.stackexchange.com/questions/115646/how-can-i-create-a-symbolic-link-in-terminal
