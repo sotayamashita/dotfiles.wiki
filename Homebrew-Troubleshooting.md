@@ -6,7 +6,8 @@ Please install XQuartz 2.7.8:
   https://xquartz.macosforge.org
 ```
 
-=> Download new version from https://xquartz.macosforge.org
+=> Download new version from https://xquartz.macosforge.org  
+\-\-\-
 <br><br>
 
 **:warning: Warning: Unbrewed header files were found in /usr/local/include.**
@@ -27,4 +28,6 @@ those kegs to fail to run properly once built. Run `brew link` on these:
     vim
 ```
 
-=> `brew link <formulae>`
+=> `brew link <formulae>`  
+\-\-\-
+<br><br>
