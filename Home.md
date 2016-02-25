@@ -1,4 +1,4 @@
-## Install
+## Install Dotfiles
 
 **Git-free**
 
@@ -8,25 +8,15 @@ Install dotfiles without git. It works only first time. It's a kind of bug:
 mkdir ~/.shdr and cd ~/.shdr; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,bootstrap.sh,LICENSE-MIT.txt}
 ```
 
-## TODO
+## Install Homebrew formulae
 
-* [ ] `~/.gitconfig` にシンボリックリンクを自動で貼る
-
-```sh
-# gitconfig
-$ ln -s ~/.shdr/git/gitconfig ~/.gitconfig
+```bash
+./brew.sh
 ```
 
-* [ ] `~.gitignore` にシンボリックリンクを自動で貼る
+## Acknowledgements
 
-```sh
-# gitignore
-$ ln -s ~/.shdr/git/gitignore ~/.gitignore
-```
+Inspiration and code was taken from many sources, including:
 
-ref: http://apple.stackexchange.com/questions/115646/how-can-i-create-a-symbolic-link-in-terminal
-
-
-## Git
-
-https://twitter.com/elijahmanor/status/697055097356943360
+* [Mathias Bynens' dotfiles](https://github.com/mathiasbynens/dotfiles)
+* [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
