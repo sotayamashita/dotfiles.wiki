@@ -1,4 +1,4 @@
-## :warning: Warning: Your XQuartz (<version>) is outdated
+**:warning: Warning: Your XQuartz (<version>) is outdated**
 
 ```
 Warning: Your XQuartz (2.7.7) is outdated
@@ -7,8 +7,9 @@ Please install XQuartz 2.7.8:
 ```
 
 => Download new version from https://xquartz.macosforge.org
+<br><br>
 
-## :warning: Warning: Unbrewed header files were found in /usr/local/include.
+**:warning: Warning: Unbrewed header files were found in /usr/local/include.**
 
 ```
 Warning: Unbrewed header files were found in /usr/local/include.
@@ -16,7 +17,7 @@ If you didn't put them there on purpose they could cause problems when
 building Homebrew formulae, and may need to be deleted.
 ```
 
-## :warning: Warning: You have unlinked kegs in your Cellar
+**:warning: Warning: You have unlinked kegs in your Cellar**
 
 ```
 Warning: You have unlinked kegs in your Cellar
