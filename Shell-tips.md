@@ -10,4 +10,4 @@ link() {
 }
 ```
 
-_https://github.com/paulmillr/dotfiles/blob/master/symlink-dotfiles.sh#L13-L19_
+_ref: https://github.com/paulmillr/dotfiles/blob/master/symlink-dotfiles.sh#L13-L19_
