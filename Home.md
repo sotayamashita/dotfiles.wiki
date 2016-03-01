@@ -5,7 +5,7 @@
 Install dotfiles without git. It works only first time. It's a kind of bug:
 
 ```javascript
-mkdir ~/.shdr and cd ~/.shdr; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,bootstrap.sh,LICENSE-MIT.txt}
+mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,bootstrap.sh,LICENSE-MIT.txt}
 ```
 
 ## Install Homebrew formulae
