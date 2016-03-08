@@ -241,6 +241,23 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 # See also: #456, #789
 ```
 
+## Custom
+
+```
+$ vim ~/.secrets
+```
+
+```
+# Git credentials
+# Note in the repository, to prevent people from accidentally committing under my name
+set GIT_AUTHOR_NAME "<name>"
+set GIT_COMITTER_NAME "$GIT_AUTHOR_NAME"
+git config --global user.name "$GIT_AUTHOR_NAME"
+
+set GIT_AUTHOR_MAIL "<email>"
+set GIT_COMITTER_EMAIL "$GIT_AUTHOR_MAIL"
+git config --global user.email "$GIT_AUTHOR_MAIL"
+```
 ## Acknowledgements
 
 Inspiration and code was taken from many sources, including:
