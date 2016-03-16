@@ -1,3 +1,9 @@
+## Index
+
+* [Install Dotfiles](#install-dotfiles)
+* [Install Homebrew Formulae](#install-homebrew-formulae)
+* [Fonts](#fonts)
+
 ## Install Dotfiles
 
 **Git-free**
@@ -258,6 +264,12 @@ set GIT_AUTHOR_MAIL "<email>"
 set GIT_COMITTER_EMAIL "$GIT_AUTHOR_MAIL"
 git config --global user.email "$GIT_AUTHOR_MAIL"
 ```
+
+## Fonts
+
+* https://github.com/mozilla/Fira
+* https://github.com/powerline/fonts
+
 ## Acknowledgements
 
 Inspiration and code was taken from many sources, including:
