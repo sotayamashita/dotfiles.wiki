@@ -2,6 +2,23 @@
 
 fish の文法にまだまだ慣れていないので自分用のメモとして書いています。自分のメモですがいつでもフィードバックは受け付けています。bash を使っている人が思うので分かりやすいように bash と fish の文法を比較しながら説明していきます。
 
+## 分岐処理
+
+**fish**
+
+```fish
+if type fisher > /dev/null/ 2>&1
+  echo 'true'
+else 
+  echo 'false'
+end
+```
+
+```fish
+type fisher > /dev/null 2>&1; and echo 'true'; or echo 'false'
+```
+
+
 ## 関数
 
 関数として定義されている一覧を `functions` というコマンドを使うことで確認することができます。また `functions` の引数にコマンド名を指定することでその関数の定義を見ることができます。
@@ -9,16 +26,22 @@ fish の文法にまだまだ慣れていないので自分用のメモとして
 **bash**
 
 ```bash
-function info() {
-  printf "\r  [ \033[00;34m..\033[0m ] $1\n"
+type_exists() {
+  if type $1 > /dev/null 2>&1; then
+    return 0
+  fi
+  return 1
 }
 ```
 
 **fish**
 
 ```fish
-function info
-  printf "\r  [ \033[00;34m..\033[0m ] $argv\n"
+function type_exists
+  if type $argv > /dev/null/ 2>&1
+    return 0
+  end
+  return 1
 end
 ```
 
