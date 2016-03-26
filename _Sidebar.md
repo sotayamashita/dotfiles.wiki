@@ -3,4 +3,5 @@
 <sub><strong>References</strong></sub>
 
 + [[Fish syntax]]
++ [[Shell tips]]
 + [[Homebrew Troubleshooting]]
