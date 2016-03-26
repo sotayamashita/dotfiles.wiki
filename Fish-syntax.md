@@ -45,6 +45,22 @@ function type_exists
 end
 ```
 
+## サブコマンド
+
+サブコマンドとはあるコマンドのもとで使われるもののことです。この説明だと思いますので以下の例を見てください。`bash` と `fish` のコードでは `~/.ssh/config` の中身を特定の単語でグレップしています。この時に `bash` ではバッククォートを使っています。一方 `fish` では括弧を使ってサブコマンドを実現しています。
+
+**bash**
+
+```
+tomahawk -h `cat ~/.ssh/config | grep $argv`
+```
+
+**fish**
+
+```fish
+tomahawk -h (cat ~/.ssh/config | grep $argv)
+```
+
 ## プロンプト
 
 fish では `shell_prompt` というのがあっていてそこに関数の定義をすることで簡単にプロンプトの見た目を変更することができます：
