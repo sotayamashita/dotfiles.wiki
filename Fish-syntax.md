@@ -80,3 +80,7 @@ end
 ```
 
 `bash` のプロンプトの `PS1` に関しては [>_.bashrc PS1 generator](http://bashrcgenerator.com/) を使うことで簡単に作ることができます。[Fishery](https://github.com/fishery) でもこんなのが欲しいので時間があれば作ります。
+
+## 参考
+
+* [fish-shellを使ってみませんか](http://qiita.com/mtwtk_man/items/dde92d0a6024bc61fa58)
