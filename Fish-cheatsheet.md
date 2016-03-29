@@ -1,4 +1,4 @@
-> Written in Japanese
+> Written in Japanese - http://fishshell.com/docs/current/tutorial.html
 
 fish の文法にまだまだ慣れていないので自分用のメモとして書いています。自分のメモですがいつでもフィードバックは受け付けています。bash を使っている人が思うので分かりやすいように bash と fish の文法を比較しながら説明していきます。
 
