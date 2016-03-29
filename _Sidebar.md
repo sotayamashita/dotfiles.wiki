@@ -2,6 +2,7 @@
 
 <sub><strong>References</strong></sub>
 
-+ [[Fish syntax]]
-+ [[Shell tips]]
++ [[Fish cheatsheet]]
++ [[Shell cheatsheet]]
++ [[Tips]]
 + [[Homebrew Troubleshooting]]
