@@ -4,5 +4,5 @@
 
 + [[Fish cheatsheet]]
 + [[Shell cheatsheet]]
-+ [[Tips]]
++ [[Tips to clean my Mac]]
 + [[Homebrew Troubleshooting]]
