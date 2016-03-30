@@ -14,7 +14,7 @@ Install dotfiles without git. It works only first time. It's a kind of bug:
 mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,bootstrap.sh,LICENSE-MIT.txt}
 ```
 
-**[↑ back to top](#index)**
+**[⇧ back to top](#index)**
 
 
 ## Install Homebrew formulae
@@ -23,7 +23,7 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 ./brew.sh
 ```
 
-**[↑ back to top](#index)**
+**[⇧ back to top](#index)**
 
 
 ## Git
@@ -252,7 +252,8 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 # Resolves: #123
 # See also: #456, #789
 ```
-**[↑ back to top](#index)**
+
+**[⇧ back to top](#index)**
 
 
 ## Custom
@@ -273,7 +274,7 @@ set GIT_COMITTER_EMAIL "$GIT_AUTHOR_MAIL"
 git config --global user.email "$GIT_AUTHOR_MAIL"
 ```
 
-**[↑ back to top](#index)**
+**[⇧ back to top](#index)**
 
 
 ## Fonts
@@ -281,7 +282,7 @@ git config --global user.email "$GIT_AUTHOR_MAIL"
 * https://github.com/mozilla/Fira
 * https://github.com/powerline/fonts
 
-**[↑ back to top](#index)**
+**[⇧ back to top](#index)**
 
 
 ## Acknowledgements
@@ -290,3 +291,5 @@ Inspiration and code was taken from many sources, including:
 
 * [Mathias Bynens' dotfiles](https://github.com/mathiasbynens/dotfiles)
 * [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
+
+**[⇧ back to top](#index)**
