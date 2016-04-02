@@ -2,6 +2,7 @@
 
 <sub><strong>References</strong></sub>
 
++ [[Fish functions]]
 + [[Fish cheatsheet]]
 + [[Shell cheatsheet]]
 + [[Tips to clean my Mac]]
