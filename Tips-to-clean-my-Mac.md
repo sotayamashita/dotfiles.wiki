@@ -1,3 +1,5 @@
+> :jp: Written in Japanese
+
 ## How to remove chrome app icons from launchpad?
 
 Open Finder, select Go/Go to Folder... (<kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd>), paste in:
