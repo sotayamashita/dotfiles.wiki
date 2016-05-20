@@ -281,6 +281,7 @@ git config --global user.email "$GIT_AUTHOR_MAIL"
 
 * https://github.com/mozilla/Fira
 * https://github.com/powerline/fonts
+* https://github.com/madmalik/mononoki
 
 **[⇧ back to top](#index)**
 
