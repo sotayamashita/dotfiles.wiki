@@ -292,5 +292,6 @@ Inspiration and code was taken from many sources, including:
 
 * [Mathias Bynens' dotfiles](https://github.com/mathiasbynens/dotfiles)
 * [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
+* [George Gritsouk's dotfiles](https://github.com/gggritso/dotfiles)
 
 **[⇧ back to top](#index)**
