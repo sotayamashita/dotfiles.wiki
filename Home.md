@@ -2,7 +2,9 @@
 
 * [Install Dotfiles](#install-dotfiles)
 * [Install Homebrew Formulae](#install-homebrew-formulae)
+* [Minimum application](#minimum-application)
 * [Fonts](#fonts)
+* [Acknowledgements](#acknowledgements)
 
 ## Install Dotfiles
 
@@ -276,6 +278,16 @@ git config --global user.email "$GIT_AUTHOR_MAIL"
 
 **[⇧ back to top](#index)**
 
+## Minimum application
+
+* Google Chrome
+* IntelliJ
+* Slack
+* iTerm 2
+* MindNode
+* ToggleDesktop
+
+**[⇧ back to top](#index)**
 
 ## Fonts
 
