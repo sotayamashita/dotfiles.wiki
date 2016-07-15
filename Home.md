@@ -291,9 +291,15 @@ git config --global user.email "$GIT_AUTHOR_MAIL"
 
 ## Fonts
 
-* https://github.com/mozilla/Fira
-* https://github.com/powerline/fonts
-* https://github.com/madmalik/mononoki
+* [mozilla/Fira](https://github.com/mozilla/Fira)
+* [powerline/fonts](https://github.com/powerline/fonts)
+* [madmalik/mononoki](https://github.com/madmalik/mononoki)
+
+**Ligatures & Coding**
+
+* [tonsky/FiraCode](https://github.com/tonsky/FiraCode/)
+* [larsenwork/monoid](https://github.com/larsenwork/monoid)
+
 
 **[⇧ back to top](#index)**
 
