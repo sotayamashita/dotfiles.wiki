@@ -315,7 +315,7 @@ atom-text-editor {
 
 **References**
 
-* https://medium.com/larsenwork-andreas-larsen/ligatures-coding-fonts-5375ab47ef8e#.1d78vowxj
+* [Ligatures & Coding](https://medium.com/larsenwork-andreas-larsen/ligatures-coding-fonts-5375ab47ef8e#.1d78vowxj)
 
 **[⇧ back to top](#index)**
 
