@@ -300,6 +300,21 @@ git config --global user.email "$GIT_AUTHOR_MAIL"
 * [tonsky/FiraCode](https://github.com/tonsky/FiraCode/)
 * [larsenwork/monoid](https://github.com/larsenwork/monoid)
 
+**Setting**
+
+Atom:
+
+```css
+atom-text-editor {
+  text-rendering: optimizeLegibility;
+}
+```
+
+* [Atom 1.1 is out](http://blog.atom.io/2015/10/29/atom-1-1-is-out.html)
+* [Basic Customization](http://flight-manual.atom.io/using-atom/sections/basic-customization/)
+
+**References**
+
 * https://medium.com/larsenwork-andreas-larsen/ligatures-coding-fonts-5375ab47ef8e#.1d78vowxj
 
 **[⇧ back to top](#index)**
