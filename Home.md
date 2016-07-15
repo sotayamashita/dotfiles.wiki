@@ -300,6 +300,7 @@ git config --global user.email "$GIT_AUTHOR_MAIL"
 * [tonsky/FiraCode](https://github.com/tonsky/FiraCode/)
 * [larsenwork/monoid](https://github.com/larsenwork/monoid)
 
+* https://medium.com/larsenwork-andreas-larsen/ligatures-coding-fonts-5375ab47ef8e#.1d78vowxj
 
 **[⇧ back to top](#index)**
 
