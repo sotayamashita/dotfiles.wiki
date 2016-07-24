@@ -6,6 +6,7 @@
 * [Fonts](#fonts)
 * [Acknowledgements](#acknowledgements)
 
+
 ## Install Dotfiles
 
 **Git-free**
@@ -28,40 +29,13 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 **[⇧ back to top](#index)**
 
 
-## Git
-
-
-**[⇧ back to top](#index)**
-
-
-## Custom
-
-```
-$ vim ~/.secrets
-```
-
-```
-# Git credentials
-# Note in the repository, to prevent people from accidentally committing under my name
-set GIT_AUTHOR_NAME "<name>"
-set GIT_COMITTER_NAME "$GIT_AUTHOR_NAME"
-git config --global user.name "$GIT_AUTHOR_NAME"
-
-set GIT_AUTHOR_MAIL "<email>"
-set GIT_COMITTER_EMAIL "$GIT_AUTHOR_MAIL"
-git config --global user.email "$GIT_AUTHOR_MAIL"
-```
-
-**[⇧ back to top](#index)**
-
-## Minimum application
+## Minimum applications
 
 * Google Chrome
+* Sublime Text 3
 * IntelliJ
-* Slack
 * iTerm 2
 * MindNode
-* ToggleDesktop
 
 **[⇧ back to top](#index)**
 
@@ -72,11 +46,11 @@ git config --global user.email "$GIT_AUTHOR_MAIL"
 
 Custom:
 
-```
+```bash
 $ vim ~/.secrets
 ```
 
-```
+```bash
 # Git credentials
 # Note in the repository, to prevent people from accidentally committing under my name
 set GIT_AUTHOR_NAME "<name>"
@@ -86,7 +60,14 @@ git config --global user.name "$GIT_AUTHOR_NAME"
 set GIT_AUTHOR_MAIL "<email>"
 set GIT_COMITTER_EMAIL "$GIT_AUTHOR_MAIL"
 git config --global user.email "$GIT_AUTHOR_MAIL"
+
+set GIT_AUTHOR_SIGNINGKEY "xxxxxxxx"
+set GIT_COMMIT_SIGNINGKEY "$GIT_AUTHOR_SIGNINGKEY"
+git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 ```
+
+* [GitHubでGPGによりデジタル署名されたコミットにバッジが表示されるようになったので設定してみる](http://qiita.com/prince_0203/items/ef0e12f2f6d150ff0485)
+* [Telling Git about your GPG key](https://help.github.com/articles/telling-git-about-your-gpg-key/)
 
 **[⇧ back to top](#index)**
 
