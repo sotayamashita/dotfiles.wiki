@@ -103,6 +103,8 @@ atom-text-editor {
 * [Yosemite Sublime Text Icon](https://dribbble.com/shots/1827862-Yosemite-Sublime-Text-Icon)
 * Designed by [Jannik Siebert](https://dribbble.com/janniks)
 
+**[⇧ back to top](#index)**
+
 
 ## Acknowledgements
 
