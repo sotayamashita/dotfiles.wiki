@@ -98,7 +98,7 @@ atom-text-editor {
 
 ## iTerm 2
 
-![](https://cloud.githubusercontent.com/assets/1587053/14232267/44241d32-f9df-11e5-86ed-9c96befba0f3.png)
+<img src="https://cloud.githubusercontent.com/assets/1587053/14232267/44241d32-f9df-11e5-86ed-9c96befba0f3.png" width="400"/>
 
 * Simple theme heavily inspired by @mathiasbynens's prompt by [Sota Yamashita](https://github.com/sotayamashita)
 
@@ -107,7 +107,7 @@ atom-text-editor {
 
 ## Sublime Text
 
-![](https://d13yacurqjgara.cloudfront.net/users/305998/screenshots/1827862/post5_1x.png)
+<img src="https://d13yacurqjgara.cloudfront.net/users/305998/screenshots/1827862/post5_1x.png" width="400"/>
 
 * [Yosemite Sublime Text Icon](https://dribbble.com/shots/1827862-Yosemite-Sublime-Text-Icon)
 * Designed by [Jannik Siebert](https://dribbble.com/janniks)
