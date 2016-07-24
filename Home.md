@@ -65,6 +65,33 @@ git config --global user.email "$GIT_AUTHOR_MAIL"
 
 **[⇧ back to top](#index)**
 
+
+## Git
+
+<img src="https://git-scm.com/images/logos/2color-lightbg@2x.png" width="400" />
+
+Custom:
+
+```
+$ vim ~/.secrets
+```
+
+```
+# Git credentials
+# Note in the repository, to prevent people from accidentally committing under my name
+set GIT_AUTHOR_NAME "<name>"
+set GIT_COMITTER_NAME "$GIT_AUTHOR_NAME"
+git config --global user.name "$GIT_AUTHOR_NAME"
+
+set GIT_AUTHOR_MAIL "<email>"
+set GIT_COMITTER_EMAIL "$GIT_AUTHOR_MAIL"
+git config --global user.email "$GIT_AUTHOR_MAIL"
+```
+
+**[⇧ back to top](#index)**
+
+
+
 ## Fonts
 
 <img src="https://github.com/andreaslarsen/monoid/raw/master/Utilities/Images/MonoidReadme.png" width="400" />
