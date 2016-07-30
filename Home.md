@@ -17,7 +17,7 @@ Install dotfiles without git. It works only first time. It's a kind of bug:
 mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,bootstrap.sh,LICENSE-MIT.txt}
 ```
 
-###### [⇧ back to top](#index)
+<sub>[⇧ back to top](#index)</sub>
 
 
 ## Install Homebrew formulae
@@ -26,7 +26,7 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 ./brew.sh
 ```
 
-###### [⇧ back to top](#index)
+<sub>[⇧ back to top](#index)</sub>
 
 
 ## Minimum applications
@@ -37,7 +37,7 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 * iTerm 2
 * MindNode
 
-###### [⇧ back to top](#index)
+<sub>[⇧ back to top](#index)</sub>
 
 
 ## Git
@@ -69,7 +69,7 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 * [GitHubでGPGによりデジタル署名されたコミットにバッジが表示されるようになったので設定してみる](http://qiita.com/prince_0203/items/ef0e12f2f6d150ff0485)
 * [Telling Git about your GPG key](https://help.github.com/articles/telling-git-about-your-gpg-key/)
 
-###### [⇧ back to top](#index)
+<sub>[⇧ back to top](#index)</sub>
 
 
 
@@ -80,7 +80,7 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 * [mozilla/Fira](https://github.com/mozilla/Fira)
 * [larsenwork/monoid](https://github.com/larsenwork/monoid)
 
-###### [⇧ back to top](#index)
+<sub>[⇧ back to top](#index)</sub>
 
 
 ## iTerm 2
@@ -89,7 +89,7 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 * Simple theme heavily inspired by @mathiasbynens's prompt by [Sota Yamashita](https://github.com/sotayamashita)
 
-###### [⇧ back to top](#index)
+<sub>[⇧ back to top](#index)</sub>
 
 
 ## Sublime Text
@@ -99,7 +99,7 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 * [Yosemite Sublime Text Icon](https://dribbble.com/shots/1827862-Yosemite-Sublime-Text-Icon)
 * Designed by [Jannik Siebert](https://dribbble.com/janniks)
 
-###### [⇧ back to top](#index)
+<sub>[⇧ back to top](#index)</sub>
 
 
 ## Acknowledgements
@@ -110,4 +110,4 @@ Inspiration and code was taken from many sources, including:
 * [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
 * [George Gritsouk's dotfiles](https://github.com/gggritso/dotfiles)
 
-###### [⇧ back to top](#index)
+<sub>[⇧ back to top](#index)</sub>
