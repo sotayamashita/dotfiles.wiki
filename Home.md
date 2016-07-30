@@ -9,12 +9,16 @@
 
 ## Install Dotfiles
 
-**Git-free**
-
-Install dotfiles without git. It works only first time. It's a kind of bug:
+**Using Git and then run the install script**
 
 ```javascript
-mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,bootstrap.sh,LICENSE-MIT.txt}
+sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/install.sh`"
+```
+
+**Git-free**
+
+```javascript
+mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE}
 ```
 
 <sub>[⇧ back to top](#index)</sub>
