@@ -1,4 +1,10 @@
 
+###### Show encoding on footer
+
+```json
+"show_encoding": true | false
+```
+
 ###### Remember Open Files
 
 ```json
