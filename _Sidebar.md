@@ -5,6 +5,6 @@
 + [[Fish functions]]
 + [[Fish cheatsheet]]
 + [[Shell cheatsheet]]
-+ [[Sublime Text Cheatsheet]]
++ [[Sublime Text 3 Cheatsheet]]
 + [[Tips to clean my Mac]]
 + [[Homebrew Troubleshooting]]
