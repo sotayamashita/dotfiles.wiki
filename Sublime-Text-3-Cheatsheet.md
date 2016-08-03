@@ -1,3 +1,8 @@
+###### 
+
+```json
+"fallback_encoding": "UTF-8"
+```
 
 ###### Show encoding on footer
 
