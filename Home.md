@@ -44,6 +44,19 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 <sub>[⇧ back to top](#index)</sub>
 
 
+## MySQL
+
+<img src="https://cloud.githubusercontent.com/assets/1587053/17461076/3dbda09c-5cba-11e6-8e10-f009bc13369c.png" width="400" />
+
+```
+prompt=\\u@\\h [\\d]>\\_
+```
+
+* [4.5.1.2 mysql Commands](http://dev.mysql.com/doc/refman/5.6/en/mysql-commands.html)
+
+<sub>[⇧ back to top](#index)</sub>
+
+
 ## Git
 
 <img src="https://git-scm.com/images/logos/2color-lightbg@2x.png" width="400" />
