@@ -1,1 +1,1 @@
-**Questions or need help?** [Open an Issue](https://github.com/sotayamashita/dotfiles/issues) !
+**Questions or need help?** [Open an Issue](https://github.com/sotayamashita/dotfiles/issues/new?labels=wiki) !
