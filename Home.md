@@ -46,13 +46,20 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 
 ## MySQL
 
-<img src="https://cloud.githubusercontent.com/assets/1587053/17461076/3dbda09c-5cba-11e6-8e10-f009bc13369c.png" width="400" />
+`~/.my.cnf`:
 
 ```
 prompt=\\u@\\h [\\d]>\\_
 ```
 
+`~/.editrc`:
+
+```
+empty ...
+```
+
 * [4.5.1.2 mysql Commands](http://dev.mysql.com/doc/refman/5.6/en/mysql-commands.html)
+* [Editline Library (libedit)](http://thrysoee.dk/editline/)
 
 <sub>[⇧ back to top](#index)</sub>
 
