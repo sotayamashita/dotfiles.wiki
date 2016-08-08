@@ -1,8 +1,8 @@
 ## Index
 
-* [Bootstrap](#bootstrap)
+* :rocket: Bootstrap
   * Install dotfiles
-* Detailed explanation of it
+* :mag: Detailed explanation of it
   * [Install Dotfiles](#install-dotfiles)
   * [Install Homebrew Formulae](#install-homebrew-formulae)
   * [Minimum application](#minimum-application)
