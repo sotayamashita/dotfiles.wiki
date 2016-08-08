@@ -1,11 +1,16 @@
 ## Index
 
+* 🚀 [Bootstrap](#bootstrap)
 * [Install Dotfiles](#install-dotfiles)
 * [Install Homebrew Formulae](#install-homebrew-formulae)
 * [Minimum application](#minimum-application)
 * [Fonts](#fonts)
 * [Acknowledgements](#acknowledgements)
 
+
+## Bootstrap
+
+todo
 
 ## Install Dotfiles
 
@@ -35,11 +40,14 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 
 ## Minimum applications
 
-* Google Chrome
-* Sublime Text 3
-* IntelliJ
+* Google Chrome - [Download latest version](https://www.google.com/chrome/browser/thankyou.html?platform=mac)
+* Sublime Text 3 - [Download latest version](https://download.sublimetext.com/Sublime%20Text%20Build%203114.dmg)
 * iTerm 2
 * MindNode
+* Dropbox
+* Quiver
+* DbVisualizer
+* Spotify
 
 <sub>[⇧ back to top](#index)</sub>
 
