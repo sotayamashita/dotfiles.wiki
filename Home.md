@@ -1,7 +1,7 @@
 ## Index
 
-* 🚀 [Bootstrap](#bootstrap)
-* Detail
+* [Bootstrap](#bootstrap)
+* Detailed explanation of it
   * [Install Dotfiles](#install-dotfiles)
   * [Install Homebrew Formulae](#install-homebrew-formulae)
   * [Minimum application](#minimum-application)
