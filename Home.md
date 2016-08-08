@@ -1,6 +1,7 @@
 ## Index
 
 * [Bootstrap](#bootstrap)
+  * Install dotfiles
 * Detailed explanation of it
   * [Install Dotfiles](#install-dotfiles)
   * [Install Homebrew Formulae](#install-homebrew-formulae)
