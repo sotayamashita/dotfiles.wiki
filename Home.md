@@ -33,9 +33,25 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 
 ## Install Homebrew formulae
 
+**Install Homebrew**
+
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+**Install formulas**
+
 ```bash
 ./brew.sh
 ```
+
+**Uninstall Homebrew**
+
+```bash
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall)"
+```
+
+* [How do I uninstall Homebrew?](https://github.com/Homebrew/brew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-homebrew)
 
 <sub>[⇧ back to top](#index)</sub>
 
