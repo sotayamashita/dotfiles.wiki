@@ -152,6 +152,13 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#index)</sub>
 
 
+## Others
+
+* shell is based on [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
+
+<sub>[⇧ back to top](#index)</sub>
+
+
 ## Acknowledgements
 
 Inspiration and code was taken from many sources, including:
