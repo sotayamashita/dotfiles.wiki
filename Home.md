@@ -33,7 +33,7 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 
 ## Create ` ~/.secrets` file
 
-```
+```javascript
 # All
 set AUTHOR_NAME "<Your Name>"
 set AUTHOR_MAIL "<Your Email Address>"
