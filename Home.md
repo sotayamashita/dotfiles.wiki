@@ -4,6 +4,7 @@
   * Install dotfiles
 * :mag: Detailed explanation of it
   * [Install Dotfiles](#install-dotfiles)
+  * [Create `~/.secrets`](#create-secrets-file)
   * [Install Homebrew Formulae](#install-homebrew-formulae)
   * [Minimum application](#minimum-application)
   * [Fonts](#fonts)
@@ -31,7 +32,7 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 <sub>[⇧ back to top](#index)</sub>
 
 
-## Create ` ~/.secrets` file
+## Create `~/.secrets` file
 
 ```javascript
 # All
