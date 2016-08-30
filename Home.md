@@ -1,9 +1,8 @@
 ## Index
 
 * :rocket: Bootstrap
-  * Install dotfiles
+  * [Bootstrap](#bootstrap)
 * :mag: Detailed explanation of it
-  * [Install Dotfiles](#install-dotfiles)
   * [Create `~/.secrets` file](#create-secrets-file)
   * [Install Homebrew Formulae](#install-homebrew-formulae)
   * [Minimum application](#minimum-application)
@@ -12,10 +11,6 @@
 
 
 ## Bootstrap
-
-todo
-
-## Install Dotfiles
 
 **Using Git and then run the install script**
 
