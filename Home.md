@@ -55,8 +55,8 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 set NPM_AUTHOR_NAME  "$AUTHOR_NAME"
 set NPM_AUTHOR_EMAIL "$AUTHOR_MAIL"
 
-npm config init-author-name  "$NPM_AUTHOR_NAME"
-npm config init-author-email "$NPM_AUTHOR_EMAIL"
+npm config --global init-author-name  "$NPM_AUTHOR_NAME"
+npm config --global init-author-email "$NPM_AUTHOR_EMAIL"
 ```
 
 <sub>[⇧ back to top](#index)</sub>
