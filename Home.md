@@ -4,7 +4,7 @@
   * Install dotfiles
 * :mag: Detailed explanation of it
   * [Install Dotfiles](#install-dotfiles)
-  * [Create `~/.secrets`](#create-secrets-file)
+  * [Create `~/.secrets` file](#create-secrets-file)
   * [Install Homebrew Formulae](#install-homebrew-formulae)
   * [Minimum application](#minimum-application)
   * [Fonts](#fonts)
