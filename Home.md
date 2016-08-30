@@ -1,4 +1,4 @@
-## Index
+# Index
 
 * :rocket: Bootstrap
   * [Just Do it](#bootstrap)
@@ -10,7 +10,9 @@
   * [Acknowledgements](#acknowledgements)
 
 
-## Bootstrap
+# Bootstrap
+
+## Just Do it
 
 **Using Git and then run the install script**
 
@@ -26,6 +28,8 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 
 <sub>[⇧ back to top](#index)</sub>
 
+
+# Detailed explanation of it
 
 ## Create `~/.secrets` file
 
