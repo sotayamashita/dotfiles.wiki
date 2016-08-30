@@ -59,6 +59,9 @@ set NPM_AUTHOR_EMAIL                  "$AUTHOR_MAIL"
 npm config --global init-author-email "$NPM_AUTHOR_EMAIL"
 ```
 
+* [Git - git-config Documentation](https://git-scm.com/docs/git-config)
+* [config | npm Documentation](https://docs.npmjs.com/misc/config)
+
 <sub>[⇧ back to top](#index)</sub>
 
 
