@@ -5,11 +5,10 @@
 * :mag: [Detailed explanation of it](#detailed-explanation-of-it)
   * [Create `~/.secrets` file](#create-secrets-file)
   * [Install Homebrew Formulae](#install-homebrew-formulae)
-  * [Minimum application](#minimum-application)
-  * [Fonts](#fonts)
-  * [Acknowledgements](#acknowledgements)
 * :muscle: [Manually](#manually)
-
+  * [Install OSX Apps](#install-osx-apps)
+  * [Install Fonts](#install-fonts)
+  * [Acknowledgements](#acknowledgements)
 
 ## Bootstrap
 
