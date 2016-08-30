@@ -31,6 +31,37 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 <sub>[⇧ back to top](#index)</sub>
 
 
+## Create ` ~/.secrets` file
+
+```
+# All
+set AUTHOR_NAME "<Your Name>"
+set AUTHOR_MAIL "<Your Email Address>"
+
+# Git
+set GIT_AUTHOR_NAME            "$AUTHOR_NAME"
+set GIT_COMITTER_NAME          "$GIT_AUTHOR_NAME"
+git config --global user.name  "$GIT_COMITTER_NAME"
+
+set GIT_AUTHOR_MAIL            "$AUTHOR_MAIL"
+set GIT_COMITTER_EMAIL         "$GIT_AUTHOR_MAIL"
+git config --global user.email "$GIT_AUTHOR_MAIL"
+
+set GIT_AUTHOR_SIGNINGKEY "xxxxxxxx"
+set GIT_COMMIT_SIGNINGKEY "$GIT_AUTHOR_SIGNINGKEY"
+git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
+
+# NPM
+set NPM_AUTHOR_NAME  "$AUTHOR_NAME"
+set NPM_AUTHOR_EMAIL "$AUTHOR_MAIL"
+
+npm config init-author-name  "$NPM_AUTHOR_NAME"
+npm config init-author-email "$NPM_AUTHOR_EMAIL"
+```
+
+<sub>[⇧ back to top](#index)</sub>
+
+
 ## Install Homebrew formulae
 
 **Install Homebrew**
@@ -68,7 +99,6 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 * Spotify
 
 <sub>[⇧ back to top](#index)</sub>
-
 
 ## MySQL
 
