@@ -1,6 +1,6 @@
 <sub><strong><a href="https://github.com/sotayamashita/dotfiles/wiki">HOME</a></strong>
 
-<sub><strong>References in :jp: </strong></sub>
+<sub><strong>References in Japanese </strong></sub>
 
 + [[Fish functions]]
 + [[Fish cheatsheet]]
