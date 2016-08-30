@@ -12,15 +12,15 @@
 
 # Bootstrap
 
-## Just Do it
+### Just Do it
 
-**Using Git and then run the install script**
+Using Git and then run the install script:
 
 ```javascript
 sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bootstrap.sh`"
 ```
 
-**Git-free**
+Git-free:
 
 ```javascript
 mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE}
