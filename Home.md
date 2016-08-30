@@ -1,4 +1,4 @@
-# Index
+## Index
 
 * :rocket: [Bootstrap](#bootstrap)
   * [Just Do it](#just-do-it)
@@ -10,7 +10,7 @@
   * [Acknowledgements](#acknowledgements)
 
 
-# Bootstrap
+## Bootstrap
 
 ### Just Do it
 
@@ -29,9 +29,9 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 <sub>[⇧ back to top](#index)</sub>
 
 
-# Detailed explanation of it
+## Detailed explanation of it
 
-## Create `~/.secrets` file
+### Create `~/.secrets` file
 
 ```javascript
 # All
