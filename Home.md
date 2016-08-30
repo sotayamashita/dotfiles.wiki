@@ -1,8 +1,8 @@
 # Index
 
-* :rocket: Bootstrap
-  * [Just Do it](#bootstrap)
-* :mag: Detailed explanation of it
+* :rocket: [Bootstrap](#bootstrap)
+  * [Just Do it](#just-do-it)
+* :mag: [Detailed explanation of it](#detailed-explanation-of-it)
   * [Create `~/.secrets` file](#create-secrets-file)
   * [Install Homebrew Formulae](#install-homebrew-formulae)
   * [Minimum application](#minimum-application)
