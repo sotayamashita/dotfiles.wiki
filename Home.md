@@ -19,7 +19,7 @@ todo
 **Using Git and then run the install script**
 
 ```javascript
-sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/install.sh`"
+sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bootstrap.sh`"
 ```
 
 **Git-free**
