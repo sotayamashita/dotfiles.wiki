@@ -3,12 +3,17 @@
 * :rocket: [Bootstrap](#bootstrap)
   * [Just Do it](#just-do-it)
 * :mag: [Detailed explanation of it](#detailed-explanation-of-it)
-  * [Create `~/.secrets` file](#create-secrets-file)
-  * [Install xcode-select]()
-  * [Install Homebrew Formulas]()
-  * [Install fish]()
-  * [Install fisherman]()
-  * [Install dotfiles]()
+  * Install
+    * [Install xcode-select]()
+    * [Install Homebrew Formulas]()
+    * [Install fish]()
+    * [Install fisherman]()
+    * [Install dotfiles]()
+  * Create Symbolic Links
+    * hoge
+    * fuga
+  * Other
+    * Create `~/.secrets` file
 * :muscle: [Manually](#manually)
   * [Install OSX Apps](#install-osx-apps)
   * [Install Fonts](#install-fonts)
