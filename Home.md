@@ -8,6 +8,7 @@
   * [Minimum application](#minimum-application)
   * [Fonts](#fonts)
   * [Acknowledgements](#acknowledgements)
+* :muscle: [Manually](#manually)
 
 
 ## Bootstrap
