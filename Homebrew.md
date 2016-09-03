@@ -11,10 +11,49 @@ Please install XQuartz 2.7.8:
 <br><br>
 
 
-**Warning: `/usr/bin` occurs before `/usr/local/bin`**
+**:warning: `/usr/bin` occurs before `/usr/local/bin`**
 
-=> Run the command below
+=> Run the command below (as recommended by Homebrew):
 
+```
+# bash
+echo 'export PATH="/usr/local/bin:$PATH"' >> ~/.bash_profile
+
+# fish
+"set PATH $PATH /usr/local/sbin" >> ~/.config/fish/config.fish
+```
+\-\-\-
+<br><br>
+
+
+**:warning: Experimental support for using Xcode without the "Command Line Tools"**
+
+=> You probably upgraded from Lion to Mountain Lion but didn't reinstall the Command Line Tools.
+\-\-\-
+<br><br>
+
+
+**:warning: Error: No such file or directory - /usr/local/Cellar**
+
+=> Run the command to create the `/usr/local/Cellar` below:
+
+```
+sudo mkdir /usr/local/Cellar
+``` 
+\-\-\-
+<br><br>
+
+
+**:warning: `/usr/local/etc` isn't writable**
+**:warning: Cannot write to `/usr/local/Cellar`**
+
+=> Run the command to change permission below:
+
+```
+sudo chown -R `whoami` /usr/local
+```
+\-\-\-
+<br><br>
 
 
 **:warning: Warning: Unbrewed header files were found in /usr/local/include.**
@@ -24,6 +63,15 @@ Warning: Unbrewed header files were found in /usr/local/include.
 If you didn't put them there on purpose they could cause problems when
 building Homebrew formulae, and may need to be deleted.
 ```
+
+=> Run the command to rm files below:
+
+```
+rm /usr/local/lib/libgd.2.0.0.dylib
+```
+\-\-\-
+<br><br>
+
 
 **:warning: Warning: You have unlinked kegs in your Cellar**
 
@@ -35,6 +83,10 @@ those kegs to fail to run properly once built. Run `brew link` on these:
     vim
 ```
 
-=> `brew link <formulae>`  
+=> Run the command to link formulae:
+
+```
+brew link <formulae>
+```  
 \-\-\-
 <br><br>
