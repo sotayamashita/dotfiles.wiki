@@ -29,6 +29,7 @@ echo 'export PATH="/usr/local/bin:$PATH"' >> ~/.bash_profile
 **:warning: Experimental support for using Xcode without the "Command Line Tools"**
 
 => You probably upgraded from Lion to Mountain Lion but didn't reinstall the Command Line Tools.
+
 \-\-\-
 <br><br>
 
