@@ -1,3 +1,5 @@
+After run `brew doctor`, Homebrew will provide helpful instructions for dealing with warnings and errors. I've tried to cover the most common sources of warnings and errors. If you run into an issue I haven't mentioned, try looking it up in the Homebrew GitHub Issues, or Google the error message.
+
 **:warning: Warning: Your XQuartz (<version>) is outdated**
 
 ```
