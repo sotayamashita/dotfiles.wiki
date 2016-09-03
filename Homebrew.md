@@ -10,6 +10,13 @@ Please install XQuartz 2.7.8:
 \-\-\-
 <br><br>
 
+
+**Warning: `/usr/bin` occurs before `/usr/local/bin`**
+
+=> Run the command below
+
+
+
 **:warning: Warning: Unbrewed header files were found in /usr/local/include.**
 
 ```
