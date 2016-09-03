@@ -45,7 +45,7 @@ sudo mkdir /usr/local/Cellar
 <br><br>
 
 
-**:warning: `/usr/local/etc` isn't writable**
+**:warning: `/usr/local/etc` isn't writable**  
 **:warning: Cannot write to `/usr/local/Cellar`**
 
 => Run the command to change permission below:
