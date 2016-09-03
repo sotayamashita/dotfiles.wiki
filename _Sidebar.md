@@ -7,4 +7,8 @@
 + [[Shell cheatsheet]]
 + [[Sublime Text 3 Cheatsheet]]
 + [[Tips to clean my Mac]]
-+ [[Homebrew Troubleshooting]]
+
+
+<sub><strong>Troubleshooting</strong></sub>
+
++ [[Homebrew]]
