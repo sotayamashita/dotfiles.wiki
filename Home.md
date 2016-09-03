@@ -5,6 +5,7 @@
 * :mag: [Detailed explanation of it](#detailed-explanation-of-it)
   * Install
     * [Install xcode-select]()
+    * [Install Homebrew]()
     * [Install Homebrew Formulas]()
     * [Install fish]()
     * [Install fisherman]()
