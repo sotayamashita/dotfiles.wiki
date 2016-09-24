@@ -12,4 +12,4 @@
 <sub><strong>Troubleshooting</strong></sub>
 
 + [[Homebrew]]
-+ [[git]]
++ [[Git]]
