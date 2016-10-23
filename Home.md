@@ -183,7 +183,7 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 ### Install OSX Apps
 
-The list of minimum apps
+The list of minimum apps:
 
 * Google Chrome - [Download latest version](https://www.google.com/chrome/browser/thankyou.html?platform=mac)
 * IntelliJ - [Download latest version](https://www.jetbrains.com/idea/download/download-thanks.html)
@@ -199,7 +199,7 @@ The list of minimum apps
 
 ### Install Fonts
 
-It not necessary but it will improve readability.
+It's not necessary but it will improve readability:
 
 * [mozilla/Fira](https://github.com/mozilla/Fira)
 * [larsenwork/monoid](https://github.com/larsenwork/monoid)
