@@ -20,7 +20,7 @@
 * :muscle: [Manually](#muscle-manually)
   * [Install OSX Apps](#install-osx-apps)
   * [Install Fonts](#install-fonts)
-* [And others](#and-others)
+* :stuck_out_tongue: [And others](#stuck_out_tongue-and-others)
   * [Coding Guide](#coding-guide)
   * [Acknowledgements](#acknowledgements)
 
@@ -204,7 +204,7 @@ It's not necessary but it will improve readability:
 
 
 
-## And others
+## :stuck_out_tongue: And others
 
 ### Coding Guide
 
