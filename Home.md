@@ -20,6 +20,8 @@
 * :muscle: [Manually](#muscle-manually)
   * [Install OSX Apps](#install-osx-apps)
   * [Install Fonts](#install-fonts)
+* [And others](#and-others)
+  * [Coding Guide](#coding-guide)
   * [Acknowledgements](#acknowledgements)
 
 ## Bootstrap
@@ -172,12 +174,6 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#index)</sub>
 
 
-## Others
-
-* Shell Style is based on [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
-
-<sub>[⇧ back to top](#index)</sub>
-
 
 ## :muscle: Manually
 
@@ -203,6 +199,16 @@ It's not necessary but it will improve readability:
 
 * [mozilla/Fira](https://github.com/mozilla/Fira)
 * [larsenwork/monoid](https://github.com/larsenwork/monoid)
+
+<sub>[⇧ back to top](#index)</sub>
+
+
+
+## And others
+
+### Coding Guide
+
+* Shell Style is based on [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
 
 <sub>[⇧ back to top](#index)</sub>
 
