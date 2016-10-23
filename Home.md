@@ -1,4 +1,6 @@
-## Index
+> It is a detail of Dotfiles. If you want to know how it works, please read this :)
+
+#### Contents
 
 * :rocket: [Bootstrap](#bootstrap)
   * [Just Do it](#just-do-it)
