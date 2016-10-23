@@ -20,7 +20,8 @@
 * :muscle: [Manually](#muscle-manually)
   * [Install OSX Apps](#install-osx-apps)
   * [Install Fonts](#install-fonts)
-  * [Install Screensaver for Mac](#install-screensaver-for-mac)
+  * [Set wallpaper](#set-wallpaper)
+  * [Set Screensaver](#set-screensaver)
 * :stuck_out_tongue: [And others](#stuck_out_tongue-and-others)
   * [Coding Guide](#coding-guide)
   * [Acknowledgements](#acknowledgements)
@@ -203,8 +204,14 @@ It's not necessary but it will improve readability:
 
 <sub>[⇧ back to top](#contents)</sub>
 
+### Setwallpaper
 
-### Install Screensaver for Mac
+* [Node.js Wallpaper](https://nodejs.org/en/about/resources/)
+
+<sub>[⇧ back to top](#contents)</sub>
+
+
+### Set Screensaver
 
 * [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) - Apple TV Aerial Screensaver for Mac
 
