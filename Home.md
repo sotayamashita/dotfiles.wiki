@@ -101,21 +101,6 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 
 <sub>[⇧ back to top](#index)</sub>
 
-
-## Minimum applications
-
-* Google Chrome - [Download latest version](https://www.google.com/chrome/browser/thankyou.html?platform=mac)
-* IntelliJ - [Download latest version](https://www.jetbrains.com/idea/download/download-thanks.html)
-* Sublime Text 3 - [Download latest version](https://download.sublimetext.com/Sublime%20Text%20Build%203114.dmg)
-* iTerm 2 - [Download latest version](https://www.iterm2.com/downloads.html)
-* 1Password - [Download latest version](https://agilebits.com/downloads)
-* Dropbox
-* Quiver
-* DbVisualizer
-* Spotify
-
-<sub>[⇧ back to top](#index)</sub>
-
 ## MySQL
 
 `~/.my.cnf`:
@@ -205,7 +190,23 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#index)</sub>
 
 
-## Acknowledgements
+## :muscle: Manually
+
+### Install OSX Apps
+
+The list of minimum apps
+
+* Google Chrome - [Download latest version](https://www.google.com/chrome/browser/thankyou.html?platform=mac)
+* IntelliJ - [Download latest version](https://www.jetbrains.com/idea/download/download-thanks.html)
+* iTerm 2 - [Download latest version](https://www.iterm2.com/downloads.html)
+* 1Password - [Download latest version](https://agilebits.com/downloads)
+* Dropbox - [Download latest version](https://www.dropbox.com/downloading)
+* Spotify - [Download latest version](https://www.spotify.com/uk/download/other/)
+* Quiver
+* DbVisualizer
+
+
+### Acknowledgements
 
 Inspiration and code was taken from many sources, including:
 
