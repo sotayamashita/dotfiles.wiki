@@ -190,7 +190,7 @@ The list of minimum apps:
 * Quiver
 * DbVisualizer
 
-<sub>[⇧ back to top](#index)</sub>
+<sub>[⇧ back to top](#contents)</sub>
 
 
 ### Install Fonts
@@ -200,7 +200,7 @@ It's not necessary but it will improve readability:
 * [mozilla/Fira](https://github.com/mozilla/Fira)
 * [larsenwork/monoid](https://github.com/larsenwork/monoid)
 
-<sub>[⇧ back to top](#index)</sub>
+<sub>[⇧ back to top](#contents)</sub>
 
 
 
@@ -210,7 +210,7 @@ It's not necessary but it will improve readability:
 
 * Shell Style is based on [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
 
-<sub>[⇧ back to top](#index)</sub>
+<sub>[⇧ back to top](#contents)</sub>
 
 
 ### Acknowledgements
@@ -221,4 +221,4 @@ Inspiration and code was taken from many sources, including:
 * [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
 * [George Gritsouk's dotfiles](https://github.com/gggritso/dotfiles)
 
-<sub>[⇧ back to top](#index)</sub>
+<sub>[⇧ back to top](#contents)</sub>
