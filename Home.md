@@ -153,17 +153,6 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#index)</sub>
 
 
-
-## Fonts
-
-<img src="https://github.com/andreaslarsen/monoid/raw/master/Utilities/Images/MonoidReadme.png" width="400" />
-
-* [mozilla/Fira](https://github.com/mozilla/Fira)
-* [larsenwork/monoid](https://github.com/larsenwork/monoid)
-
-<sub>[⇧ back to top](#index)</sub>
-
-
 ## iTerm 2
 
 <img src="https://cloud.githubusercontent.com/assets/1587053/14232267/44241d32-f9df-11e5-86ed-9c96befba0f3.png" width="400"/>
@@ -204,6 +193,18 @@ The list of minimum apps
 * Spotify - [Download latest version](https://www.spotify.com/uk/download/other/)
 * Quiver
 * DbVisualizer
+
+<sub>[⇧ back to top](#index)</sub>
+
+
+### Install Fonts
+
+It not necessary but it will improve readability.
+
+* [mozilla/Fira](https://github.com/mozilla/Fira)
+* [larsenwork/monoid](https://github.com/larsenwork/monoid)
+
+<sub>[⇧ back to top](#index)</sub>
 
 
 ### Acknowledgements
