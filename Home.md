@@ -17,7 +17,7 @@
     * fuga
   * Other
     * Create `~/.secrets` file
-* :muscle: [Manually](#manually)
+* :muscle: [Manually](#muscle-manually)
   * [Install OSX Apps](#install-osx-apps)
   * [Install Fonts](#install-fonts)
   * [Acknowledgements](#acknowledgements)
