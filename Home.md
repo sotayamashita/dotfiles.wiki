@@ -189,6 +189,7 @@ The list of minimum apps:
 * 1Password - [Download latest version](https://agilebits.com/downloads)
 * Dropbox - [Download latest version](https://www.dropbox.com/downloading)
 * Spotify - [Download latest version](https://www.spotify.com/uk/download/other/)
+* Juice - [Download latest version](https://github.com/brianmichel/Juice)
 * Quiver
 * DbVisualizer
 
