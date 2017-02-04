@@ -1,4 +1,4 @@
-> It is a detail of Dotfiles. If you want to know how it works, please read this :)
+> It's a detail of Dotfiles. If you want to know how it works, please read this :smile:
 
 #### Contents
 
@@ -26,7 +26,6 @@
   * [Acknowledgements](#acknowledgements)
 
 ## Bootstrap
-
 ### Just Do it
 
 Using Git and then run the install script:
@@ -41,10 +40,51 @@ Git-free:
 mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE}
 ```
 
-<sub>[⇧ back to top](#index)</sub>
+<sub>[⇧ back to top](#ontents)</sub>
 
 
 ## Detailed explanation of it
+### Check Command Line Tools (CLT) for Xcode
+```bash
+#######################################
+# Install xcode-select
+# Arguments:
+#   none
+# Returns:
+#   none
+#######################################
+install_xcode() {
+  if ! type xcode-select >&- && xpath=$( xcode-select --print-path ) && test -d "${xpath}" && test -x "${xpath}"; then
+    info "Running xcode-select --install"
+    xcode-select --install
+  else
+    success "xcode-select already installed"
+  fi
+}
+```
+<sub>[⇧ back to top](#ontents)</sub>
+
+
+### Check Homebrew
+```bash
+#######################################
+# Install homebrew
+# Arguments:
+#   none
+# Returns:
+#   none
+#######################################
+install_homebrew() {
+  if ! type_exists "brew"; then
+    info "Installing brew"
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+  else
+    success "all fomulas already installed"
+  fi
+}
+```
+<sub>[⇧ back to top](#ontents)</sub>
+
 
 ### Create `~/.secrets` file
 
