@@ -2,10 +2,6 @@
 
 #### Contents
 
-<details>
-
-<!-- toc -->
-
 * :rocket: [Bootstrap](#bootstrap)
   * [Just Do it](#just-do-it)
 * :mag: [Detailed explanation of it](#detailed-explanation-of-it)
@@ -20,7 +16,6 @@
     * hoge
     * fuga
   * Other
-    * Create `~/.secrets` file
 * :muscle: [Manually](#muscle-manually)
   * [Install OSX Apps](#install-osx-apps)
   * [Install Fonts](#install-fonts)
@@ -29,10 +24,6 @@
 * :stuck_out_tongue: [And others](#stuck_out_tongue-and-others)
   * [Coding Guide](#coding-guide)
   * [Acknowledgements](#acknowledgements)
-
-<!-- tocstop -->
-
-</details>
 
 ## Bootstrap
 
