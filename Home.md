@@ -2,6 +2,10 @@
 
 #### Contents
 
+<details>
+
+<!-- toc -->
+
 * :rocket: [Bootstrap](#bootstrap)
   * [Just Do it](#just-do-it)
 * :mag: [Detailed explanation of it](#detailed-explanation-of-it)
@@ -25,6 +29,10 @@
 * :stuck_out_tongue: [And others](#stuck_out_tongue-and-others)
   * [Coding Guide](#coding-guide)
   * [Acknowledgements](#acknowledgements)
+
+<!-- tocstop -->
+
+</details>
 
 ## Bootstrap
 
