@@ -45,23 +45,7 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 
 ## Detailed explanation of it
 ### Check Command Line Tools (CLT) for Xcode
-```bash
-#######################################
-# Install xcode-select
-# Arguments:
-#   none
-# Returns:
-#   none
-#######################################
-install_xcode() {
-  if ! type xcode-select >&- && xpath=$( xcode-select --print-path ) && test -d "${xpath}" && test -x "${xpath}"; then
-    info "Running xcode-select --install"
-    xcode-select --install
-  else
-    success "xcode-select already installed"
-  fi
-}
-```
+
 <sub>[⇧ back to top](#ontents)</sub>
 
 
