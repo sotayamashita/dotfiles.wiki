@@ -105,7 +105,6 @@ npm config --global init-author-email "$NPM_AUTHOR_EMAIL"
 
 
 ## Install Homebrew formulae
-
 **Install Homebrew**
 
 ```bash
@@ -201,62 +200,45 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 
 ## :muscle: Manually
-
 ### Install OSX Apps
-
-The list of minimum apps:
-
-* Google Chrome - [Download latest version](https://www.google.com/chrome/browser/thankyou.html?platform=mac)
-* IntelliJ - [Download latest version](https://www.jetbrains.com/idea/download/download-thanks.html)
-* iTerm 2 - [Download latest version](https://www.iterm2.com/downloads.html)
-* 1Password - [Download latest version](https://agilebits.com/downloads)
-* Dropbox - [Download latest version](https://www.dropbox.com/downloading)
-* Spotify - [Download latest version](https://www.spotify.com/uk/download/other/)
-* Juice - [Download latest version](https://github.com/brianmichel/Juice)
-* Quiver
-* DbVisualizer
+- Google Chrome 
+- Editor of JetBrain
+- iTerm 2
+- 1Password 
+- Dropbox
+- Spotify
 
 <sub>[⇧ back to top](#contents)</sub>
 
 
 ### Install Fonts
-
-It's not necessary but it will improve readability:
-
-* [mozilla/Fira](https://github.com/mozilla/Fira)
-* [larsenwork/monoid](https://github.com/larsenwork/monoid)
+- [mozilla/Fira](https://github.com/mozilla/Fira)
 
 <sub>[⇧ back to top](#contents)</sub>
 
-### Setwallpaper
 
-* [Node.js Wallpaper](https://nodejs.org/en/about/resources/)
+### Set wallpaper
+- [free Neon-inspired wallpapers](http://www.opera.com/content/download/8526/270218/version/2/file/cad738b58ab61d1a4a392c185361be58179d8432__f6c8004cc8f1347c59e56e8dabd50176.zip) by [Luke Choice](http://velvetspectrum.com/)
 
 <sub>[⇧ back to top](#contents)</sub>
 
 
 ### Set Screensaver
-
-* [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) - Apple TV Aerial Screensaver for Mac
+- [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) - Apple TV Aerial Screensaver for Mac
 
 <sub>[⇧ back to top](#contents)</sub>
 
 
 ## :stuck_out_tongue: And others
-
 ### Coding Guide
-
-* Shell Style is based on [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
+- Shell Style is based on [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
 
 <sub>[⇧ back to top](#contents)</sub>
 
 
 ### Acknowledgements
-
-Inspiration and code was taken from many sources, including:
-
-* [Mathias Bynens' dotfiles](https://github.com/mathiasbynens/dotfiles)
-* [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
-* [George Gritsouk's dotfiles](https://github.com/gggritso/dotfiles)
+- [Mathias Bynens' dotfiles](https://github.com/mathiasbynens/dotfiles)
+- [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
+- [George Gritsouk's dotfiles](https://github.com/gggritso/dotfiles)
 
 <sub>[⇧ back to top](#contents)</sub>
