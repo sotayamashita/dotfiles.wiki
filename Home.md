@@ -187,20 +187,8 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 <sub>[⇧ back to top](#index)</sub>
 
-
-## Sublime Text
-
-<img src="https://d13yacurqjgara.cloudfront.net/users/305998/screenshots/1827862/post5_1x.png" width="400"/>
-
-* [Yosemite Sublime Text Icon](https://dribbble.com/shots/1827862-Yosemite-Sublime-Text-Icon)
-* Designed by [Jannik Siebert](https://dribbble.com/janniks)
-
-<sub>[⇧ back to top](#index)</sub>
-
-
-
 ## :muscle: Manually
-### Install OSX Apps
+### Install OSX apps
 - Google Chrome 
 - Editor of JetBrain
 - iTerm 2
@@ -211,7 +199,7 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#contents)</sub>
 
 
-### Install Fonts
+### Install font
 - [mozilla/Fira](https://github.com/mozilla/Fira)
 
 <sub>[⇧ back to top](#contents)</sub>
@@ -223,14 +211,14 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#contents)</sub>
 
 
-### Set Screensaver
+### Set screensaver
 - [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) - Apple TV Aerial Screensaver for Mac
 
 <sub>[⇧ back to top](#contents)</sub>
 
 
 ## :stuck_out_tongue: And others
-### Coding Guide
+### Coding guide
 - Shell Style is based on [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
 
 <sub>[⇧ back to top](#contents)</sub>
