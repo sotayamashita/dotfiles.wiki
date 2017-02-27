@@ -180,7 +180,6 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 
 ## iTerm 2
-
 <img src="https://cloud.githubusercontent.com/assets/1587053/14232267/44241d32-f9df-11e5-86ed-9c96befba0f3.png" width="400"/>
 
 * Simple theme heavily inspired by @mathiasbynens's prompt by [Sota Yamashita](https://github.com/sotayamashita)
@@ -189,12 +188,13 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 ## :muscle: Manually
 ### Install OSX apps
-- Google Chrome 
-- Editor of JetBrain
-- iTerm 2
-- 1Password 
-- Dropbox
-- Spotify
+- Google Chrome for surfing :surfer:
+- Editor of JetBrain for coding :man_technologist:
+- iTerm 2 for coding :man_technologist:
+- 1 Password for password :key:
+- Dropbox for data :package:
+- Bear for memo :memo:
+- Spotify for music :headphones:
 
 <sub>[⇧ back to top](#contents)</sub>
 
