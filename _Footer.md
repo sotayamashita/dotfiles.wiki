@@ -1,1 +1,1 @@
-**Questions or need help?** [Open an Issue](https://github.com/sotayamashita/dotfiles/issues/new?labels=wiki) !
+<h2 class="blog-feedback-header with-twitter">Have feedback? Let <a href="https://twitter.com/sota0805?lang=en"  target="blank">@sota0805</a> know on Twitter.</h2><p class="blog-feedback-description">Need help or found a bug? <a href="https://github.com/sotayamashita/dotfiles/issues/new?labels=wiki">Create a issue</a>.</p>
