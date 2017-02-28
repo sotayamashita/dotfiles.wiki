@@ -204,6 +204,10 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 <sub>[⇧ back to top](#contents)</sub>
 
+### Set theme
+- [Dracula - A dark theme for what](https://draculatheme.com/)
+
+<sub>[⇧ back to top](#contents)</sub>
 
 ### Set wallpaper
 - [free Neon-inspired wallpapers](http://www.opera.com/content/download/8526/270218/version/2/file/cad738b58ab61d1a4a392c185361be58179d8432__f6c8004cc8f1347c59e56e8dabd50176.zip) by [Luke Choice](http://velvetspectrum.com/)
