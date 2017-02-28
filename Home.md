@@ -199,7 +199,7 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#contents)</sub>
 
 
-### Install font
+### Set font
 - [mozilla/Fira](https://github.com/mozilla/Fira)
 
 <sub>[⇧ back to top](#contents)</sub>
