@@ -187,11 +187,6 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#index)</sub>
 
 ## :muscle: Manually
-### Configure Jetbrain Product
-- [ ] `Preferences > Editor > General > Appearance > Show line numbers`
-- [ ] `Preferences > Editor > General > Ensure line feed at file end on Save`
-- [ ] `Preferences > Appearance Behavior > Appearance > Show memory indicator`
-
 ### Install OSX apps
 - Google Chrome for surfing :surfer:
 - Editor of JetBrain for coding :man_technologist:
@@ -201,23 +196,23 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 - Bear for memo :memo:
 - Spotify for music :headphones:
 
-<sub>[⇧ back to top](#contents)</sub>
+
+### Configure Jetbrain Product
+- [ ] Search and check `Show line numbers` on to know line numbers
+- [ ] Search and check `Ensure line feed at file end on Save` on to avoid committing no new line file
+- [ ] Search and check `Show memory indicator`
 
 
 ### Set font
 - [mozilla/Fira](https://github.com/mozilla/Fira)
 
-<sub>[⇧ back to top](#contents)</sub>
 
 ### Set theme
 - [Dracula - A dark theme for what](https://draculatheme.com/)
 
-<sub>[⇧ back to top](#contents)</sub>
 
 ### Set wallpaper
 - [Neon-inspired wallpapers](http://www.opera.com/content/download/8526/270218/version/2/file/cad738b58ab61d1a4a392c185361be58179d8432__f6c8004cc8f1347c59e56e8dabd50176.zip) by [Luke Choice](http://velvetspectrum.com/)
-
-<sub>[⇧ back to top](#contents)</sub>
 
 
 ### Set screensaver
