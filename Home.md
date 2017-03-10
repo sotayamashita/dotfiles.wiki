@@ -201,6 +201,11 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 - [ ] Search and check `Show line numbers` on to know line numbers
 - [ ] Search and check `Ensure line feed at file end on Save` on to avoid committing no new line file
 - [ ] Search and check `Show memory indicator`
+- Install plugins
+  - [ ] .ignore
+  - [ ] BashSupport
+  - [ ] PlantUML
+  - [ ] Gfm
 
 
 ### Set font
@@ -240,13 +245,13 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#contents)</sub>
 
 
-### Coding guide
+## Coding guide
 - Shell Style is based on [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
 
 <sub>[⇧ back to top](#contents)</sub>
 
 
-### Acknowledgements
+## Acknowledgements
 - [Mathias Bynens' dotfiles](https://github.com/mathiasbynens/dotfiles)
 - [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
 - [George Gritsouk's dotfiles](https://github.com/gggritso/dotfiles)
