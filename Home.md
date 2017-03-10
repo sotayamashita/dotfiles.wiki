@@ -187,6 +187,11 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#index)</sub>
 
 ## :muscle: Manually
+### Configure Jetbrain Product
+- [ ] `Preferences > Editor > General > Appearance > Show line numbers`
+- [ ] `Preferences > Editor > General > Ensure line feed at file end on Save`
+- [ ] `Preferences > Appearance Behavior > Appearance > Show memory indicator`
+
 ### Install OSX apps
 - Google Chrome for surfing :surfer:
 - Editor of JetBrain for coding :man_technologist:
