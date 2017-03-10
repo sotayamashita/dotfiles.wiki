@@ -198,14 +198,16 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 
 ### Configure Jetbrain Product
-- [ ] Search and check `Show line numbers` on to know line numbers
-- [ ] Search and check `Ensure line feed at file end on Save` on to avoid committing no new line file
+- [ ] Search and check `Show tabs in single row` on
+- [ ] Search and check `Show line numbers` on
+- [ ] Search and check `Ensure line feed at file end on Save` on
 - [ ] Search and check `Show memory indicator`
 - Install plugins
   - [ ] .ignore
   - [ ] BashSupport
   - [ ] PlantUML
-  - [ ] Gfm
+  - [ ] Markdown Navigator
+
 
 
 ### Set font
