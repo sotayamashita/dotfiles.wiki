@@ -187,6 +187,8 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#index)</sub>
 
 ## :muscle: Manually
+> It will be set automatically instead of man power.
+
 ### Install OSX apps
 - Google Chrome for surfing :surfer:
 - Editor of JetBrain for coding :man_technologist:
@@ -209,7 +211,6 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
   - [ ] Markdown Navigator
 
 
-
 ### Set font
 - [mozilla/Fira](https://github.com/mozilla/Fira)
 
@@ -229,6 +230,8 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 
 ## :stuck_out_tongue: And others
+> Anything I want to keep in mind.
+
 ### Wiki guide
 `_Sidebar`:
 ```
@@ -244,16 +247,12 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <h2 class="blog-feedback-header with-twitter">Have feedback? Let <a href="https://twitter.com/sota0805?lang=en"  target="blank">@sota0805</a> know on Twitter.</h2><p class="blog-feedback-description">Need help or found a bug? <a href="https://github.com/sotayamashita/<repo>/issues/new?labels=wiki">Create a issue</a>.</p>
 ```
 
-<sub>[⇧ back to top](#contents)</sub>
 
-
-## Coding guide
+### Coding guide
 - Shell Style is based on [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
 
-<sub>[⇧ back to top](#contents)</sub>
 
-
-## Acknowledgements
+### Acknowledgements
 - [Mathias Bynens' dotfiles](https://github.com/mathiasbynens/dotfiles)
 - [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
 - [George Gritsouk's dotfiles](https://github.com/gggritso/dotfiles)
