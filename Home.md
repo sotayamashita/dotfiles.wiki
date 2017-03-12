@@ -2,28 +2,10 @@
 
 #### Contents
 
-* :rocket: [Bootstrap](#bootstrap)
-  * [Just Do it](#just-do-it)
-* :mag: [Detailed explanation of it](#detailed-explanation-of-it)
-  * Install
-    * [Install xcode-select]()
-    * [Install Homebrew]()
-    * [Install Homebrew Formulas]()
-    * [Install fish]()
-    * [Install fisherman]()
-    * [Install dotfiles]()
-  * Create Symbolic Links
-    * hoge
-    * fuga
-  * Other
-* :muscle: [Manually](#muscle-manually)
-  * [Install OSX Apps](#install-osx-apps)
-  * [Install Fonts](#install-fonts)
-  * [Set wallpaper](#set-wallpaper)
-  * [Set Screensaver](#set-screensaver)
-* :stuck_out_tongue: [And others](#stuck_out_tongue-and-others)
-  * [Coding Guide](#coding-guide)
-  * [Acknowledgements](#acknowledgements)
+* [Bootstrap](#bootstrap)
+* [Detailed explanation of it]()
+* [Manually]()
+* [Miscellaneous]()
 
 ## Bootstrap
 ### Just Do it
@@ -229,7 +211,7 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#contents)</sub>
 
 
-## :stuck_out_tongue: And others
+## :stuck_out_tongue: Miscellaneous
 > Anything I want to keep in mind.
 
 ### Wiki guide
