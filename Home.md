@@ -154,5 +154,6 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 - [Mathias Bynens' dotfiles](https://github.com/mathiasbynens/dotfiles)
 - [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
 - [George Gritsouk's dotfiles](https://github.com/gggritso/dotfiles)
+- [Awesome Dotfiles](https://github.com/webpro/awesome-dotfiles)
 
 <sub>[⇧ back to top](#contents)</sub>
