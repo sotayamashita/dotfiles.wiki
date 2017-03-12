@@ -22,36 +22,10 @@ Git-free:
 mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE}
 ```
 
-<sub>[⇧ back to top](#ontents)</sub>
+<sub>[⇧ back to top](#contents)</sub>
 
 
 ## Detailed explanation of it
-### Check Command Line Tools (CLT) for Xcode
-
-<sub>[⇧ back to top](#ontents)</sub>
-
-
-### Check Homebrew
-```bash
-#######################################
-# Install homebrew
-# Arguments:
-#   none
-# Returns:
-#   none
-#######################################
-install_homebrew() {
-  if ! type_exists "brew"; then
-    info "Installing brew"
-    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-  else
-    success "all fomulas already installed"
-  fi
-}
-```
-<sub>[⇧ back to top](#ontents)</sub>
-
-
 ### Create `~/.secrets` file
 
 ```javascript
@@ -85,53 +59,7 @@ npm config --global init-author-email "$NPM_AUTHOR_EMAIL"
 
 <sub>[⇧ back to top](#index)</sub>
 
-
-## Install Homebrew formulae
-**Install Homebrew**
-
-```bash
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-
-**Install formulas**
-
-```bash
-./brew.sh
-```
-
-**Uninstall Homebrew**
-
-```bash
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall)"
-```
-
-* [How do I uninstall Homebrew?](https://github.com/Homebrew/brew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-homebrew)
-
-<sub>[⇧ back to top](#index)</sub>
-
-## MySQL
-
-`~/.my.cnf`:
-
-```
-prompt=\\u@\\h [\\d]>\\_
-```
-
-`~/.editrc`:
-
-```
-empty ...
-```
-
-* [4.5.1.2 mysql Commands](http://dev.mysql.com/doc/refman/5.6/en/mysql-commands.html)
-* [Editline Library (libedit)](http://thrysoee.dk/editline/)
-
-<sub>[⇧ back to top](#index)</sub>
-
-
 ## Git
-
-<img src="https://git-scm.com/images/logos/2color-lightbg@2x.png" width="400" />
 
 Custom:
 
@@ -161,13 +89,6 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <sub>[⇧ back to top](#index)</sub>
 
 
-## iTerm 2
-<img src="https://cloud.githubusercontent.com/assets/1587053/14232267/44241d32-f9df-11e5-86ed-9c96befba0f3.png" width="400"/>
-
-* Simple theme heavily inspired by @mathiasbynens's prompt by [Sota Yamashita](https://github.com/sotayamashita)
-
-<sub>[⇧ back to top](#index)</sub>
-
 ## :muscle: Manually
 > It will be set automatically instead of man power.
 
@@ -182,30 +103,27 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 
 ### Configure Jetbrain Product
-- [ ] Search and check `Show tabs in single row` on
-- [ ] Search and check `Show line numbers` on
-- [ ] Search and check `Ensure line feed at file end on Save` on
-- [ ] Search and check `Show memory indicator`
-- Install plugins
-  - [ ] .ignore
-  - [ ] BashSupport
-  - [ ] PlantUML
-  - [ ] Markdown Navigator
+- Search and check `Show tabs in single row` on
+- Search and check `Show line numbers` on
+- Search and check `Ensure line feed at file end on Save` on
+- Search and check `Show memory indicator`
+- Install plugins:
+  - .ignore
+  - BashSupport
+  - PlantUML
+  - Markdown Navigator
 
-
-### Set font
+### Font
 - [mozilla/Fira](https://github.com/mozilla/Fira)
 
 
-### Set theme
+### Theme of all editors
 - [Dracula - A dark theme for what](https://draculatheme.com/)
 
-
-### Set wallpaper
+### Wallpaper
 - [Neon-inspired wallpapers](http://www.opera.com/content/download/8526/270218/version/2/file/cad738b58ab61d1a4a392c185361be58179d8432__f6c8004cc8f1347c59e56e8dabd50176.zip) by [Luke Choice](http://velvetspectrum.com/)
 
-
-### Set screensaver
+### Screensaver
 - [Apple TV Aerial Screensaver for Mac](https://github.com/JohnCoates/Aerial) by [John Coates](https://github.com/JohnCoates)
 
 <sub>[⇧ back to top](#contents)</sub>
@@ -229,10 +147,8 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 <h2 class="blog-feedback-header with-twitter">Have feedback? Let <a href="https://twitter.com/sota0805?lang=en"  target="blank">@sota0805</a> know on Twitter.</h2><p class="blog-feedback-description">Need help or found a bug? <a href="https://github.com/sotayamashita/<repo>/issues/new?labels=wiki">Create a issue</a>.</p>
 ```
 
-
 ### Coding guide
 - Shell Style is based on [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
-
 
 ### Acknowledgements
 - [Mathias Bynens' dotfiles](https://github.com/mathiasbynens/dotfiles)
