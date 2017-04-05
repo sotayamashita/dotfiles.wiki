@@ -144,7 +144,9 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 `_Footer`:
 ```
-<h2 class="blog-feedback-header with-twitter">Have feedback? Let <a href="https://twitter.com/sota0805?lang=en"  target="blank">@sota0805</a> know on Twitter.</h2><p class="blog-feedback-description">Need help or found a bug? <a href="https://github.com/sotayamashita/<repo>/issues/new?labels=wiki">Create a issue</a>.</p>
+[issue]: https://github.com/sotayamashita/dotfiles/issues/new?labels=wiki
+
+Need help or found a bug? [Create a issue][issue].
 ```
 
 ### Coding guide
