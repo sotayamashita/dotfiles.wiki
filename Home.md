@@ -31,6 +31,8 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 - [ref](https://help.github.com/articles/generating-a-new-gpg-key/) 
 - [ref](http://qiita.com/prince_0203/items/ef0e12f2f6d150ff0485)
 
+## Install JDK
+
 ### Install OSX apps
 - Google Chrome for surfing :surfer:
 - Editor of JetBrain for coding :man_technologist:
