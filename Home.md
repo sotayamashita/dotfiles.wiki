@@ -37,7 +37,6 @@ mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/
 - iTerm 2 for coding :man_technologist:
 - 1 Password for password :key:
 - Dropbox for data :package:
-- Bear for memo :memo:
 - Spotify for music :headphones:
 
 
