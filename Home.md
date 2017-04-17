@@ -11,7 +11,7 @@
 Using Git and then run the install script:
 
 ```javascript
-sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bootstrap.sh`"
+sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/bootstrap.sh`"
 ```
 
 Git-free:
