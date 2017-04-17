@@ -3,12 +3,10 @@
 #### Contents
 
 * [Bootstrap](#bootstrap)
-* [Detailed explanation of it]()
-* [Manually]()
-* [Miscellaneous]()
+* [Manually](#manually)
+* [Miscellaneous](#miscellaneous)
 
 ## Bootstrap
-### Just Do it
 
 Using Git and then run the install script:
 
@@ -19,78 +17,19 @@ sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/mast
 Git-free:
 
 ```javascript
-mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE}
+mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE,.editorconfig}
 ```
 
 <sub>[⇧ back to top](#contents)</sub>
 
+## Manually
 
-## Detailed explanation of it
-### Create `~/.secrets` file
-
-```javascript
-# All
-set AUTHOR_NAME                       "<Your Name>"
-set AUTHOR_MAIL                       "<Your Email Address>"
-
-# Git
-set GIT_AUTHOR_NAME                   "$AUTHOR_NAME"
-set GIT_COMITTER_NAME                 "$GIT_AUTHOR_NAME"
-git config --global user.name         "$GIT_COMITTER_NAME"
-
-set GIT_AUTHOR_MAIL                   "$AUTHOR_MAIL"
-set GIT_COMITTER_EMAIL                "$GIT_AUTHOR_MAIL"
-git config --global user.email        "$GIT_AUTHOR_MAIL"
-
-set GIT_AUTHOR_SIGNINGKEY             "xxxxxxxx"
-set GIT_COMMIT_SIGNINGKEY             "$GIT_AUTHOR_SIGNINGKEY"
-git config --global user.signingkey   "$GIT_AUTHOR_SIGNINGKEY"
-
-# NPM
-set NPM_AUTHOR_NAME                   "$AUTHOR_NAME"
-npm config --global init-author-name  "$NPM_AUTHOR_NAME"
-
-set NPM_AUTHOR_EMAIL                  "$AUTHOR_MAIL"
-npm config --global init-author-email "$NPM_AUTHOR_EMAIL"
-```
-
-* [Git - git-config Documentation](https://git-scm.com/docs/git-config)
-* [config | npm Documentation](https://docs.npmjs.com/misc/config)
-
-<sub>[⇧ back to top](#index)</sub>
-
-## Git
-
-Custom:
-
-```bash
-$ vim ~/.secrets
-```
-
-```bash
-# Git credentials
-# Note in the repository, to prevent people from accidentally committing under my name
-set GIT_AUTHOR_NAME "<name>"
-set GIT_COMITTER_NAME "$GIT_AUTHOR_NAME"
-git config --global user.name "$GIT_AUTHOR_NAME"
-
-set GIT_AUTHOR_MAIL "<email>"
-set GIT_COMITTER_EMAIL "$GIT_AUTHOR_MAIL"
-git config --global user.email "$GIT_AUTHOR_MAIL"
-
-set GIT_AUTHOR_SIGNINGKEY "xxxxxxxx"
-set GIT_COMMIT_SIGNINGKEY "$GIT_AUTHOR_SIGNINGKEY"
-git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
-```
-
-* [GitHubでGPGによりデジタル署名されたコミットにバッジが表示されるようになったので設定してみる](http://qiita.com/prince_0203/items/ef0e12f2f6d150ff0485)
-* [Telling Git about your GPG key](https://help.github.com/articles/telling-git-about-your-gpg-key/)
-
-<sub>[⇧ back to top](#index)</sub>
-
-
-## :muscle: Manually
 > It will be set automatically instead of man power.
+
+### Generating a GPG key
+
+- [ref](https://help.github.com/articles/generating-a-new-gpg-key/) 
+- [ref](http://qiita.com/prince_0203/items/ef0e12f2f6d150ff0485)
 
 ### Install OSX apps
 - Google Chrome for surfing :surfer:
@@ -116,7 +55,6 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 ### Font
 - [mozilla/Fira](https://github.com/mozilla/Fira)
 
-
 ### Theme of all editors
 - [Dracula - A dark theme for what](https://draculatheme.com/)
 
@@ -128,8 +66,7 @@ git config --global user.signingkey "$GIT_AUTHOR_SIGNINGKEY"
 
 <sub>[⇧ back to top](#contents)</sub>
 
-
-## :stuck_out_tongue: Miscellaneous
+## Miscellaneous
 > Anything I want to keep in mind.
 
 ### Wiki guide
