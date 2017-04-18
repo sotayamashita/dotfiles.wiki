@@ -12,6 +12,10 @@ Using Git and then run the install script:
 
 ```bash
 sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/dotfiles`"
+#             │││└─ follow redirects
+#             ││└── show error messages
+#             │└─── don't show the progress meter
+#             └──── fail silently (no output at all) on HTTP errors (H)
 ```
 
 Git-free:
