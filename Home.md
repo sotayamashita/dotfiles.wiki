@@ -12,16 +12,18 @@ Using Git and then run the install script:
 
 ```bash
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/dotfiles) init"
-#             │││└─ follow redirects
-#             ││└── show error messages
-#             │└─── don't show the progress meter
-#             └──── fail silently (no output at all) on HTTP errors (H)
+#              │││└─ follow redirects
+#              ││└── show error messages
+#              │└─── don't show the progress meter
+#              └──── fail silently (no output at all) on HTTP errors (H)
 ```
 
 Git-free:
 
 ```bash
-mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE,.editorconfig}
+mkdir ~/.dotfiles; and cd ~/.dotfiles; 
+curl -#L https://github.com/sotayamashita/dotfiles/tarball/master \
+  | tar -xzv --strip-components 1 --exclude={README.md,LICENSE,.editorconfig}
 ```
 
 <sub>[⇧ back to top](#contents)</sub>
