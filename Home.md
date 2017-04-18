@@ -10,13 +10,13 @@
 
 Using Git and then run the install script:
 
-```javascript
-sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/bootstrap.sh`"
+```bash
+sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/dotfiles`"
 ```
 
 Git-free:
 
-```javascript
+```bash
 mkdir ~/.dotfiles and cd ~/.dotfiles; curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE,.editorconfig}
 ```
 
