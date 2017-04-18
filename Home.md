@@ -10,7 +10,7 @@
 
 Using Git and then run the install script:
 
-```javascript
+```bash
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/dotfiles) init"
 #              │││└─ follow redirects
 #              ││└── show error messages
@@ -20,10 +20,9 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/mas
 
 Git-free:
 
-```javascript
+```bash
 mkdir ~/.dotfiles; and cd ~/.dotfiles; 
-curl -#L https://github.com/sotayamashita/dotfiles/tarball/master \
-  | tar -xzv --strip-components 1 --exclude={README.md,LICENSE,.editorconfig}
+curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE,.editorconfig}
 ```
 
 <sub>[⇧ back to top](#contents)</sub>
