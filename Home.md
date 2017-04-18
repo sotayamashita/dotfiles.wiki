@@ -21,8 +21,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/mas
 Git-free:
 
 ```bash
-mkdir ~/.dotfiles; and cd ~/.dotfiles; 
-curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE,.editorconfig}
+mkdir ~/.dotfiles; and cd ~/.dotfiles; and curl -#L https://github.com/sotayamashita/dotfiles/tarball/master | tar -xzv --strip-components 1 --exclude={README.md,LICENSE,.editorconfig}
 ```
 
 <sub>[⇧ back to top](#contents)</sub>
