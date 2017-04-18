@@ -2,11 +2,11 @@
 
 #### Contents
 
-* [Bootstrap](#bootstrap)
+* [Install](#install)
 * [Manually](#manually)
 * [Miscellaneous](#miscellaneous)
 
-## Bootstrap
+## Install
 
 Using Git and then run the install script:
 
