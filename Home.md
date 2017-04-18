@@ -11,7 +11,7 @@
 Using Git and then run the install script:
 
 ```bash
-sh -c "`curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/dotfiles`"
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/dotfiles) init"
 #             │││└─ follow redirects
 #             ││└── show error messages
 #             │└─── don't show the progress meter
