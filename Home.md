@@ -98,6 +98,7 @@ Need help or found a bug? [Create a issue][issue].
 - [Mathias Bynens' dotfiles](https://github.com/mathiasbynens/dotfiles)
 - [Nicolas Gallagher's dotfiles](https://github.com/necolas/dotfiles)
 - [George Gritsouk's dotfiles](https://github.com/gggritso/dotfiles)
+- [Cătălin Mariș's dotfiels](https://github.com/alrra/dotfiles)
 - [Awesome Dotfiles](https://github.com/webpro/awesome-dotfiles)
 
 <sub>[⇧ back to top](#contents)</sub>
