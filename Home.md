@@ -26,6 +26,15 @@ mkdir ~/.dotfiles; and cd ~/.dotfiles; and curl -#L https://github.com/sotayamas
 
 <sub>[⇧ back to top](#contents)</sub>
 
+## Custom OS X defaults
+
+```bash
+defaults write com.apple.appstore WebKitDeveloperExtras -bool true
+#                    │                     │                 └─ changes
+#                    │                     └─────────────────── setting
+#                    └───────────────────────────────────────── pliset file
+```
+
 ## Manually
 
 > It will be set automatically instead of man power.
