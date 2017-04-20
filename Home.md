@@ -28,12 +28,19 @@ mkdir ~/.dotfiles; and cd ~/.dotfiles; and curl -#L https://github.com/sotayamas
 
 ## Custom OS X defaults
 
+Change setting:
+
 ```bash
 defaults write com.apple.appstore WebKitDeveloperExtras -bool true
-#              ──────┬───────────　　─────────┬───────────　　─────┬─────
 #                    │                     │                 └─ changes
 #                    │                     └─────────────────── setting
 #                    └───────────────────────────────────────── pliset file
+```
+
+Confirm setting:
+
+```bash
+defaults read com.apple.appstore
 ```
 
 <sub>[⇧ back to top](#contents)</sub>
