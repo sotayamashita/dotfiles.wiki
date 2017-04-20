@@ -30,6 +30,7 @@ mkdir ~/.dotfiles; and cd ~/.dotfiles; and curl -#L https://github.com/sotayamas
 
 ```bash
 defaults write com.apple.appstore WebKitDeveloperExtras -bool true
+#              ──────┬───────────　　─────────┬───────────　　─────┬─────
 #                    │                     │                 └─ changes
 #                    │                     └─────────────────── setting
 #                    └───────────────────────────────────────── pliset file
