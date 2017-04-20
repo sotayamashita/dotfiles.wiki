@@ -35,6 +35,9 @@ defaults write com.apple.appstore WebKitDeveloperExtras -bool true
 #                    └───────────────────────────────────────── pliset file
 ```
 
+<sub>[⇧ back to top](#contents)</sub>
+
+
 ## Manually
 
 > It will be set automatically instead of man power.
