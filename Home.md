@@ -48,7 +48,13 @@ defaults read com.apple.appstore
 
 ## Manually
 
-> It will be set automatically instead of man power.
+> It will be set automatically instead of manpower.
+
+### Permission
+
+- `~.ssh` should be `775 700 (drwx------)`
+- `~/.ssh/.pub` should be `644 (-rw-r--r--)`
+- `~/.ssh/id_rsa` should be `600 (-rw-------)`
 
 ### Generating a GPG key
 
