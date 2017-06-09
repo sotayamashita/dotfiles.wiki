@@ -50,6 +50,11 @@ defaults read com.apple.appstore
 
 > It will be set automatically instead of manpower.
 
+- Install Dropbox
+- Install apps from App Store
+- Install JDK8
+- 
+
 ### Permission
 
 - `~.ssh` should be `775 700 (drwx------)`
