@@ -48,18 +48,21 @@ defaults read com.apple.appstore
 
 ## Manually
 
-> It will be set automatically instead of manpower.
+### Install softwares:
 
 - Install Dropbox
 - Install apps from App Store
 - Install JDK8
-- 
 
-### Permission
+### Check permissions
 
 - `~.ssh` should be `775 700 (drwx------)`
 - `~/.ssh/.pub` should be `644 (-rw-r--r--)`
 - `~/.ssh/id_rsa` should be `600 (-rw-------)`
+
+### Check keyboard shortcut
+
+- <kbd>⌘`</kbd> [ref](https://superuser.com/questions/299241/in-mac-os-what-is-the-keyboard-shortcut-to-switch-between-windows-of-the-same-a)
 
 ### Generating a GPG key
 
