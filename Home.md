@@ -53,6 +53,8 @@ defaults read com.apple.appstore
 - Install Dropbox
 - Install apps from App Store
 - Install JDK8
+- Install google IME
+- Install JetBrain toolbox
 
 ### Check permissions
 
