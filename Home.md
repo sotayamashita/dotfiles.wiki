@@ -1,7 +1,7 @@
 > It's a detail of Dotfiles. If you want to know how it works, please read this :smile:
 
 ```bash
-Developer Experience
+
 ```
 
 #### Contents
@@ -20,6 +20,8 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/mas
 #              ││└── show error messages
 #              │└─── don't show the progress meter
 #              └──── fail silently (no output at all) on HTTP errors (H)
+
+# Developer Experience
 ```
 
 Git-free:
