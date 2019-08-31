@@ -1,7 +1,10 @@
-# My setup guide
+# Setup guide
 
+:raised_hands: It is my own setup guide but I'm keenly aware people are using it for theirs.
 
-
+```bash
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/sotayamashita/dotfiles/master/bin/dotfiles) run"
+```
 
 
 ----
