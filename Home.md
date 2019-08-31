@@ -1,3 +1,14 @@
+# My setup guide
+
+
+
+
+
+----
+<br><br><br><br><br><br><br>
+
+
+
 > It's a detail of Dotfiles. If you want to know how it works, please read this :smile:
 
 ```bash
