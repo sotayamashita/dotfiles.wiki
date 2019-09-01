@@ -157,5 +157,6 @@ Need help or found a bug? [Create a issue][issue].
 - [Cătălin Mariș's dotfiels](https://github.com/alrra/dotfiles)
 - [Awesome Dotfiles](https://github.com/webpro/awesome-dotfiles)
 - https://github.com/diimdeep/dotfiles
+- https://gist.github.com/johan/6108880
 
 <sub>[⇧ back to top](#contents)</sub>
